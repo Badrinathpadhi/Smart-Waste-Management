@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoNova — Smart Waste Management</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="16" cy="16" r="16" fill="#2ecc71"/>
+      <path d="M16 8C11.582 8 8 11.582 8 16C8 20.418 11.582 24 16 24C20.418 24 24 20.418 24 16" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <path d="M22 10L24 8L26 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="16" cy="16" r="3" fill="white"/>
+      <path d="M16 13V11" stroke="#2ecc71" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    EcoNova
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#stats">Impact</a></li>
+    <li><a href="#cta" class="nav-cta">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#stats" onclick="closeMobile()">Impact</a>
+  <a href="#cta" class="nav-cta" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="dot"></span> &nbsp;Sustainable Future
+      </div>
+      <h1 class="hero-title invisible" id="heroTitle">
+        Smart Waste<br/>Management<br/>for a <span class="accent">Cleaner</span><br/>Future
+      </h1>
+      <p class="hero-sub invisible" id="heroSub">
+        We deliver intelligent waste collection, recycling, and monitoring solutions that empower communities and protect the planet — one ton at a time.
+      </p>
+      <div class="hero-actions invisible" id="heroActions">
+        <a href="#services" class="btn-primary">
+          Get Started
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#about" class="btn-secondary">
+          Learn More
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M8 11V7.5M8 5.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual invisible" id="heroVisual">
+      <div class="hero-illustration">
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring"></div>
+        <div class="hero-center-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M26 6C14.954 6 6 14.954 6 26C6 37.046 14.954 46 26 46C37.046 46 46 37.046 46 26" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 14L46 8L52 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="26" cy="26" r="7" fill="rgba(255,255,255,0.25)" stroke="white" stroke-width="2"/>
+            <path d="M26 22V20M26 32V30" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M22 26H20M32 26H30" stroke="white" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="orbit-node">♻️</div>
+        <div class="orbit-node">🌱</div>
+        <div class="orbit-node">🌍</div>
+        <div class="orbit-node">💧</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title">End-to-End Waste Solutions</h2>
+      <p class="section-sub">From doorstep collection to advanced recycling — our integrated services cover every step of the waste journey.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="card-icon">🚛</div>
+        <h3 class="card-title">Waste Collection</h3>
+        <p class="card-desc">Scheduled, reliable curbside and commercial pickup with route-optimised fleets that minimise fuel consumption and emissions.</p>
+        <a href="#" class="card-link">
+          Explore
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="service-card">
+        <div class="card-icon">♻️</div>
+        <h3 class="card-title">Recycling Solutions</h3>
+        <p class="card-desc">Advanced material recovery facilities that sort, process, and repurpose paper, plastics, metals, and e-waste at scale.</p>
+        <a href="#" class="card-link">
+          Explore
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="service-card">
+        <div class="card-icon">📡</div>
+        <h3 class="card-title">Smart Monitoring</h3>
+        <p class="card-desc">IoT-enabled smart bins and real-time dashboards give municipalities full visibility into fill-levels and collection efficiency.</p>
+        <a href="#" class="card-link">
+          Explore
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="service-card">
+        <div class="card-icon">🤝</div>
+        <h3 class="card-title">Community Programs</h3>
+        <p class="card-desc">Awareness campaigns, school initiatives, and neighbourhood clean-up drives that inspire lasting behaviour change.</p>
+        <a href="#" class="card-link">
+          Explore
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <div class="about-illustration">
+          <span class="floating-leaf">🍃</span>
+          <span class="floating-leaf">🌿</span>
+          <span class="floating-leaf">🍀</span>
+          <span class="floating-leaf">🌱</span>
+          <div class="about-svg-wrap">
+            <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="90" cy="90" r="78" stroke="rgba(30,132,73,0.25)" stroke-width="2" stroke-dasharray="8 6"/>
+              <circle cx="90" cy="90" r="54" stroke="rgba(30,132,73,0.20)" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <path d="M90 30C56.863 30 30 56.863 30 90C30 123.137 56.863 150 90 150C123.137 150 150 123.137 150 90" stroke="#1e8449" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M140 42L150 32L160 42" stroke="#1e8449" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="90" cy="90" r="18" fill="rgba(46,204,113,0.15)" stroke="#2ecc71" stroke-width="2.5"/>
+              <text x="90" y="96" text-anchor="middle" font-size="18" fill="#1e8449">🌍</text>
+            </svg>
+          </div>
+        </div>
+        <div class="about-badge-float">
+          <div>
+            <div class="num">12+</div>
+            <div class="lbl">Years of<br/>Experience</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Mission</span>
+        <h2 class="section-title">Rethinking Waste for a Better Planet</h2>
+        <p class="section-sub" style="margin-bottom:1.8rem;">
+          Founded in 2012, EcoNova believes waste is a resource in the wrong place. We combine cutting-edge technology, rigorous processes, and community-first values to close the loop on waste — turning yesterday's discards into tomorrow's materials.
+        </p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="about-feat-icon">✅</div>
+            <span><strong>ISO 14001 Certified</strong> — internationally recognised environmental management standards.</span>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">🌱</div>
+            <span><strong>Carbon-Neutral Fleet</strong> — 60% electric vehicles with offset programmes for the rest.</span>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">📊</div>
+            <span><strong>Data-Driven Operations</strong> — real-time analytics for continuous efficiency improvement.</span>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon">🤝</div>
+            <span><strong>200+ Partner Municipalities</strong> — trusted by cities and towns across the country.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="stats-inner">
+    <div class="stats-header">
+      <span class="section-tag">Our Impact</span>
+      <h2 class="section-title">Numbers That Speak</h2>
+      <p class="section-sub">Every statistic represents real change — cleaner streets, healthier ecosystems, and stronger communities.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">♻️</div>
+        <div class="stat-num" data-target="10000">0</div>
+        <div class="stat-label">Tons Recycled<br/>Every Year</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🏙️</div>
+        <div class="stat-num" data-target="200">0</div>
+        <div class="stat-label">Cities &amp;<br/>Municipalities</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🌱</div>
+        <div class="stat-num" data-target="5000">0</div>
+        <div class="stat-label">Tonnes CO₂<br/>Offset Annually</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">👥</div>
+        <div class="stat-num" data-target="1200">0</div>
+        <div class="stat-label">Skilled<br/>Employees</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="section-inner">
+    <div class="cta-box">
+      <div class="cta-glow"></div>
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Build a Cleaner Tomorrow?</h2>
+        <p class="cta-sub">Partner with EcoNova and put your community on the path to zero waste. Our team is ready to design a custom solution for you.</p>
+        <a href="#" class="btn-cta">
+          Join Us Today
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#2ecc71"/><path d="M16 8C11.582 8 8 11.582 8 16C8 20.418 11.582 24 16 24C20.418 24 24 20.418 24 16" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M22 10L24 8L26 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="3" fill="white"/></svg>
+          EcoNova
+        </a>
+        <p>Smart, sustainable waste management solutions that empower communities and protect our planet for future generations.</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-btn" aria-label="Instagram">📸</a>
+          <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Waste Collection</a></li>
+          <li><a href="#">Recycling</a></li>
+          <li><a href="#">Smart Monitoring</a></li>
+          <li><a href="#">Community Programs</a></li>
+          <li><a href="#">Hazardous Waste</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Partners</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">hello@econova.green</a></li>
+          <li><a href="#">+1 (800) 326-6682</a></li>
+          <li><a href="#">Help Centre</a></li>
+          <li><a href="#">Report Issue</a></li>
+          <li><a href="#">Request Quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 EcoNova Inc. All rights reserved.</span>
+      <span>
+        <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+        <a href="#">Cookie Settings</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
